@@ -18,12 +18,12 @@
 <g class="ficha" style="animation-delay:0.46s"><rect x="699.5" y="86" width="196.5" height="108" rx="16" fill="#1d1b2e"/><rect x="695.5" y="82" width="196.5" height="108" rx="16" fill="#fffaf0" stroke="#1d1b2e" stroke-width="2"/><text x="715.5" y="132" font-family="fraunces-numero" font-size="40" fill="#1d1b2e">5</text><text x="715.5" y="158" font-family="bricolage-normal" font-size="14.5" fill="#575366"><tspan x="715.5" dy="0">years building on</tspan><tspan x="715.5" dy="18">GitHub</tspan></text></g>
 <text x="52" y="228" font-family="mono" font-size="12" letter-spacing="1.5" fill="#575366">WHAT I WRITE IN</text>
 <clipPath id="barra"><rect x="52" y="240" width="400" height="16" rx="8"/></clipPath><g clip-path="url(#barra)">
-<rect class="tramo" style="animation-delay:0.5s" x="52.0" y="240" width="161.5" height="16" fill="#c63c22"/>
-<rect class="tramo" style="animation-delay:0.6s" x="213.0" y="240" width="82.1" height="16" fill="#3346d3"/>
-<rect class="tramo" style="animation-delay:0.7s" x="294.7" y="240" width="56.7" height="16" fill="#e0a800"/>
-<rect class="tramo" style="animation-delay:0.8s" x="350.9" y="240" width="46.9" height="16" fill="#1f7a6c"/>
-<rect class="tramo" style="animation-delay:0.9s" x="397.3" y="240" width="26.4" height="16" fill="#8e44ad"/>
-<rect class="tramo" style="animation-delay:1.0s" x="423.2" y="240" width="29.3" height="16" fill="#575366"/>
+<rect class="tramo" style="animation-delay:0.5s" x="52.0" y="240" width="161.1" height="16" fill="#c63c22"/>
+<rect class="tramo" style="animation-delay:0.6s" x="212.6" y="240" width="82.3" height="16" fill="#3346d3"/>
+<rect class="tramo" style="animation-delay:0.7s" x="294.4" y="240" width="56.8" height="16" fill="#e0a800"/>
+<rect class="tramo" style="animation-delay:0.8s" x="350.7" y="240" width="47.0" height="16" fill="#1f7a6c"/>
+<rect class="tramo" style="animation-delay:0.9s" x="397.2" y="240" width="26.5" height="16" fill="#8e44ad"/>
+<rect class="tramo" style="animation-delay:1.0s" x="423.1" y="240" width="29.4" height="16" fill="#575366"/>
 </g><rect x="52" y="240" width="400" height="16" rx="8" fill="none" stroke="#1d1b2e" stroke-width="2"/>
 <circle cx="57" cy="280" r="5" fill="#c63c22"/><text x="68" y="284" font-family="mono" font-size="12.5" fill="#1d1b2e">JavaScript <tspan fill="#575366">40%</tspan></text>
 <circle cx="193" cy="280" r="5" fill="#3346d3"/><text x="204" y="284" font-family="mono" font-size="12.5" fill="#1d1b2e">TypeScript <tspan fill="#575366">20%</tspan></text>
@@ -32,7 +32,7 @@
 <circle cx="193" cy="304" r="5" fill="#8e44ad"/><text x="204" y="308" font-family="mono" font-size="12.5" fill="#1d1b2e">Dart <tspan fill="#575366">6%</tspan></text>
 <circle cx="329" cy="304" r="5" fill="#575366"/><text x="340" y="308" font-family="mono" font-size="12.5" fill="#1d1b2e">Other <tspan fill="#575366">7%</tspan></text>
 <text x="520" y="228" font-family="mono" font-size="12" letter-spacing="1.5" fill="#575366">LATELY</text>
-<text x="520" y="254" font-family="bricolage" font-size="15" fill="#1d1b2e"><tspan fill="#c63c22">✦ </tspan>PPO_Presentacion</text><text x="900" y="254" text-anchor="end" font-family="mono" font-size="12.5" fill="#575366">yesterday</text>
+<text x="520" y="254" font-family="bricolage" font-size="15" fill="#1d1b2e"><tspan fill="#c63c22">✦ </tspan>PPO_Presentacion</text><text x="900" y="254" text-anchor="end" font-family="mono" font-size="12.5" fill="#575366">today</text>
 <text x="520" y="282" font-family="bricolage" font-size="15" fill="#1d1b2e"><tspan fill="#c63c22">✦ </tspan>Presentacion_PPO</text><text x="900" y="282" text-anchor="end" font-family="mono" font-size="12.5" fill="#575366">yesterday</text>
 <text x="520" y="310" font-family="bricolage" font-size="15" fill="#1d1b2e"><tspan fill="#c63c22">✦ </tspan>pikeras72.github.io</text><text x="900" y="310" text-anchor="end" font-family="mono" font-size="12.5" fill="#575366">1 month ago</text>
 </svg>
