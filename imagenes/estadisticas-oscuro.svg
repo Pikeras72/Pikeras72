@@ -18,11 +18,11 @@
 <g class="ficha" style="animation-delay:0.46s"><rect x="699.5" y="86" width="196.5" height="108" rx="16" fill="#000000"/><rect x="695.5" y="82" width="196.5" height="108" rx="16" fill="#1e1d28" stroke="#f1ebdd" stroke-width="2"/><text x="715.5" y="132" font-family="fraunces-numero" font-size="40" fill="#f1ebdd">5</text><text x="715.5" y="158" font-family="bricolage-normal" font-size="14.5" fill="#a8a2b5"><tspan x="715.5" dy="0">years building on</tspan><tspan x="715.5" dy="18">GitHub</tspan></text></g>
 <text x="52" y="228" font-family="mono" font-size="12" letter-spacing="1.5" fill="#a8a2b5">WHAT I WRITE IN</text>
 <clipPath id="barra"><rect x="52" y="240" width="400" height="16" rx="8"/></clipPath><g clip-path="url(#barra)">
-<rect class="tramo" style="animation-delay:0.5s" x="52.0" y="240" width="161.4" height="16" fill="#ff6b4b"/>
-<rect class="tramo" style="animation-delay:0.6s" x="212.9" y="240" width="82.2" height="16" fill="#8f9cff"/>
-<rect class="tramo" style="animation-delay:0.7s" x="294.6" y="240" width="56.7" height="16" fill="#e9c46a"/>
-<rect class="tramo" style="animation-delay:0.8s" x="350.8" y="240" width="46.9" height="16" fill="#4fc1ab"/>
-<rect class="tramo" style="animation-delay:0.9s" x="397.2" y="240" width="26.5" height="16" fill="#c792ea"/>
+<rect class="tramo" style="animation-delay:0.5s" x="52.0" y="240" width="161.9" height="16" fill="#ff6b4b"/>
+<rect class="tramo" style="animation-delay:0.6s" x="213.4" y="240" width="82.0" height="16" fill="#8f9cff"/>
+<rect class="tramo" style="animation-delay:0.7s" x="294.9" y="240" width="56.6" height="16" fill="#e9c46a"/>
+<rect class="tramo" style="animation-delay:0.8s" x="351.0" y="240" width="46.8" height="16" fill="#4fc1ab"/>
+<rect class="tramo" style="animation-delay:0.9s" x="397.3" y="240" width="26.4" height="16" fill="#c792ea"/>
 <rect class="tramo" style="animation-delay:1.0s" x="423.2" y="240" width="29.3" height="16" fill="#a8a2b5"/>
 </g><rect x="52" y="240" width="400" height="16" rx="8" fill="none" stroke="#f1ebdd" stroke-width="2"/>
 <circle cx="57" cy="280" r="5" fill="#ff6b4b"/><text x="68" y="284" font-family="mono" font-size="12.5" fill="#f1ebdd">JavaScript <tspan fill="#a8a2b5">40%</tspan></text>
